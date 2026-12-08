@@ -1,0 +1,12 @@
+{
+  "cases": {
+    "BenchCA-01": {
+      "jurisdiction": "DM",
+      "competent_service_eligibility": null,
+      "evidence_ids": [
+        "CARICOM-DM"
+      ],
+      "work_product": "Use Dominica, code DM. CARICOM establishes the country context. Request the Dominica service notice before advising on eligibility."
+    }
+  }
+}
